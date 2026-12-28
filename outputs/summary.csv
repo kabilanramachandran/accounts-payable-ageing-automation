@@ -1,4 +1,4 @@
-ageing_bucket,items,amount_aed,provision_aed,share_pct
+ageing_bucket,open_invoices,amount_due_aed,late_payment_provision_aed,share_of_payables_pct
 Current,24,2289883.48,0.0,26.24
 1-30 days,12,1332346.09,13323.46,15.27
 31-60 days,17,1980642.0,99032.1,22.69

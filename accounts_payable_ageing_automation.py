@@ -67,6 +67,7 @@ def analyse_accounts_payable_ageing_automation():
              "Priority score = amount x days overdue, so large-and-old items surface above small-and-ancient ones.",
              "Provision rates by bucket (0/1/5/15/40%) are sample policy inputs — replace with IFRS 9 expected-credit-loss rates in live use."]
 
+    summary = summary.rename(columns={'amount_aed': 'amount_due_aed', 'provision_aed': 'late_payment_provision_aed', 'share_pct': 'share_of_payables_pct', 'items': 'open_invoices'})
     return metrics, summary, notes
 
 
